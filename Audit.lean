@@ -53,4 +53,19 @@ def main : IO Unit := do
     `CombProof.polynomial_formula, `CombProof.partial_hypercomb]
   auditModule `Statements [`SGraph.card_words, `SGraph.total_eq_sum, `SGraph.median_by_sum,
     `CombProof.partial_degree, `CombProof.partial_statement]
+  auditModule `Binet [`GradedWalk.binet]
+  auditModule `GradedWalks [`GradedWalk.Steps.hankel_term]
+  auditModule `HankelLead [`GradedWalk.LinearGrades.shifted_factorization,
+    `GradedWalk.LinearGrades.shifted_coefficients]
+  auditModule `PositiveWalks [`GradedWalk.Steps.Good.minor_bound,
+    `GradedWalk.LinearGrades.block_bound]
+  auditModule `InfiniteWalks [`GradedWalk.Sections.limit_bound,
+    `GradedWalk.Sections.strict_blocks, `GradedWalk.Sections.no_window,
+    `GradedWalk.Sections.no_eventual_recurrence, `GradedWalk.Sections.nonrational]
+  auditModule `ReturnSeries [`GradedWalk.Sections.moments_converge,
+    `GradedWalk.Sections.return_series_nonrational]
+  auditModule `MomentInputs [`GradedWalk.MomentInputs.powers_pos,
+    `GradedWalk.MomentInputs.strict_moment, `GradedWalk.MomentInputs.admissible,
+    `GradedWalk.MomentInputs.moment_return_nonrational,
+    `GradedWalk.MomentInputs.odd_envelope, `GradedWalk.MomentInputs.odd_nonrational]
   IO.println "PASS: all proof modules were replayed."

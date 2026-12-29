@@ -1,5 +1,7 @@
 # Guide to the proofs
 
+The matrix arguments have a [separate guide to graded walks](GradedWalks.md), including the shifted determinant formula and the passage to infinite sections.
+
 The notation here normalizes some integer sums to averages. [HigherBases.lean](HigherBases.lean) keeps the sums integral. [Hypercombs.lean](Hypercombs.lean) uses real polynomials and complex evaluations. [Statements.lean](Statements.lean) relates the conclusions to the underlying finite sets.
 
 ## Medians for $p\ge4$

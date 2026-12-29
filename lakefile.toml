@@ -1,6 +1,10 @@
 name = "ProofNotes"
 version = "1.0.0"
-defaultTargets = ["HigherBases", "Hypercombs", "Statements"]
+defaultTargets = [
+  "HigherBases", "Hypercombs", "Statements",
+  "Binet", "GradedWalks", "HankelLead", "PositiveWalks",
+  "InfiniteWalks", "ReturnSeries", "MomentInputs"
+]
 
 [leanOptions]
 autoImplicit = false
@@ -19,3 +23,24 @@ name = "Hypercombs"
 
 [[lean_lib]]
 name = "Statements"
+
+[[lean_lib]]
+name = "Binet"
+
+[[lean_lib]]
+name = "GradedWalks"
+
+[[lean_lib]]
+name = "HankelLead"
+
+[[lean_lib]]
+name = "PositiveWalks"
+
+[[lean_lib]]
+name = "InfiniteWalks"
+
+[[lean_lib]]
+name = "ReturnSeries"
+
+[[lean_lib]]
+name = "MomentInputs"
